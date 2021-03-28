@@ -4,15 +4,15 @@ This roadmap is a starting point for defining direction.  It'll undoubtedly chan
 # 1.0 - Stabilized People/Groups/Attendance/Finances
 The goal here is to launch a minimally viable product and get the first handful of churches on board in production.  Most likely once not currently using any form of church management software.
 
-* Fix any outstanding bugs in these areas
-* Get automated tests in good shape and figure out a means for them to automatically run on a regular basis.  I believe this can be done with the cypress open source plan. https://www.cypress.io/oss-plan/
-* Find a way to load test wll.  Ideally with the same cypress scripts.
+* Find a way to load test well.  Ideally with the same cypress scripts.
 * Make sure churches can produce the printable reports they need to feel comfortable moving to an online system.
+* * This will likely require adding a new Core API of "Reporting" that is a GraphQL wrapper of the other Core APIs.
+* * Users should have an interface to select the main report object (People, Groups, etc), which fields they want from it and and child objects (Attendance, Giving, etc) and filters for each.
 
 # 1.1 Covid measures
 Everyone needing to touch the same tablet to checkin is a bit problematic at the moment. The goal is to enable touchless checkin and provide a platform for future mobile features for the congregation.
 
-* Develop a React Native app for both iOS and Android to allow people to check in from their phones
+* Develop a React Native app for both iOS and Android to allow people to check in from their phones (underway - B1App)
 * It needs to still print labels to a nearby printer.  Likely using push notifications to the tablet associated with the printer.
 
 # 1.2 - Ease of migration
@@ -21,7 +21,6 @@ Provide a clear path for more churches to come online without needing direct sup
 * Provide a very easy way to quickly get to an interactive demo of the system and play around with it.
 * Make sure the import/export system is rock solid to provide easy means of making backups.
 * Schedule regular backups to .zip files for every church monthly or weekly that are archived in the event of a major system problem, using the import/export functionality.
-* Work on providing an easy means of self-hosting the entire system (Docker?) for churches who aren’t comfortable with their data being hosted externally..
 * Build a conversion tool to easily import data from other ChMS systems to provide a transition path.  This will likely be a separate stand-alone app.  The focus initially should be on ChMS platforms used by smaller churches.
 
 # 1.3 - Tasks, Forms and Workflows/Automations
